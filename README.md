@@ -1,16 +1,64 @@
-## Hi there 👋
+# 👩🏻‍💻 Eline Viktoria Tobiassen
 
-<!--
-**elineviktoria/elineviktoria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tredjeårsstudent i frontend- og mobilutvikling (bachelor) med særlig interesse for struktur, brukeropplevelse og sammenhengen mellom frontend og backend.
 
-Here are some ideas to get you started:
+Jeg bygger fullstack-løsninger, mobilapplikasjoner og strukturerte UI-prosjekter med fokus på kvalitet, lesbarhet og helhetlig arkitektur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Utvalgte prosjekter
+
+### 🚗 Fullstack – Nettside for bilforhandler
+Fullstack-løsning utviklet for kunde med dynamiske sider, kontaktskjema og administrasjonspanel.
+
+**Teknologi:** React, Tailwind, Node.js, Express, MongoDB  
+**Fokus:** API-struktur, validering, admin-flyt, deploy og CI
+
+→ [Se repository](https://github.com/ehlma/ABCDealWeb)
+
+---
+
+### 💄 Nettside for selvstendig næringsdrivende (MUA)
+Moderne produksjonssatt nettside med backend for e-posthåndtering og ansvar for hosting og videre drift.
+
+**Teknologi:** React, Vite, Tailwind, Node.js, Hetzner  
+**Fokus:** Stabilitet, sikkerhet, produksjonssetting
+
+→ https://theresehommedal.no  
+→ [Repository](https://github.com/ehlma/theresehommedal-no)
+
+---
+
+### 📱 Kryssplattform-eksamen (React Native)
+Mobilapplikasjon utviklet i smidig prosjektform med API-integrasjon og strukturert state-håndtering.
+
+**Teknologi:** React Native, REST API, Git  
+**Fokus:** Brukerflyt, feil-håndtering i UI, API-integrasjon
+
+→ [Se repository](https://github.com/elineviktoria/smidig-eksamen)
+
+---
+
+### 🍎 iOS-eksamen – Kartbasert app
+Kartbasert iOS-applikasjon med MapKit, søk, filtrering og lagring av favorittsteder.
+
+**Teknologi:** Swift, SwiftUI, MapKit, MVVM  
+**Fokus:** Feature-struktur, state-håndtering, koordinering mellom UI og kart  
+
+→ [Se repository](https://github.com/elineviktoria/EKSAMENPG5602)
+
+---
+
+## Teknisk profil
+
+**Frontend:** React, TypeScript, SwiftUI, Jetpack Compose  
+**Backend:** Node.js, Express, .NET/C#, Java, Kotlin  
+**Databaser:** SQL, NoSQL, MongoDB, SQLite  
+**Arbeidsmetodikk:** Smidig utvikling, Git-flyt, manuell testing
+
+---
+
+## Kontakt
+
+[LinkedIn](https://www.linkedin.com/in/elinetobiassen/)
+E-post: eline@tobiassen.no
