@@ -8,7 +8,7 @@ Jeg bygger fullstack-løsninger, mobilapplikasjoner og strukturerte UI-prosjekte
 
 ## Utvalgte prosjekter
 
-### 🚗 Fullstack – Nettside for bilforhandler
+### Fullstack – Nettside for bilforhandler
 Fullstack-løsning utviklet for kunde med dynamiske sider, kontaktskjema og administrasjonspanel.
 
 **Teknologi:** React, Tailwind, Node.js, Express, MongoDB  
@@ -18,7 +18,7 @@ Fullstack-løsning utviklet for kunde med dynamiske sider, kontaktskjema og admi
 
 ---
 
-### 💄 Nettside for selvstendig næringsdrivende (MUA)
+### Nettside for selvstendig næringsdrivende (MUA)
 Moderne produksjonssatt nettside med backend for e-posthåndtering og ansvar for hosting og videre drift.
 
 **Teknologi:** React, Vite, Tailwind, Node.js, Hetzner  
@@ -29,7 +29,7 @@ Moderne produksjonssatt nettside med backend for e-posthåndtering og ansvar for
 
 ---
 
-### 📱 Kryssplattform-eksamen (React Native)
+### Kryssplattform-eksamen (React Native)
 Mobilapplikasjon utviklet i smidig prosjektform med API-integrasjon og strukturert state-håndtering.
 
 **Teknologi:** React Native, REST API, Git  
@@ -39,7 +39,7 @@ Mobilapplikasjon utviklet i smidig prosjektform med API-integrasjon og strukture
 
 ---
 
-### 🍎 iOS-eksamen – Kartbasert app
+### iOS-eksamen – Kartbasert app
 Kartbasert iOS-applikasjon med MapKit, søk, filtrering og lagring av favorittsteder.
 
 **Teknologi:** Swift, SwiftUI, MapKit, MVVM  
